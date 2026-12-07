@@ -6,17 +6,21 @@ function Menu() {
   const navigate = useNavigate();
   return (
     <nav>
-      <Link to='/'>Accueil</Link>
-      {/* NavLink ajoute une classe quand le lien est actif */}
-      <NavLink to="./pages/Accueil">Produits</NavLink>
+      <Link to="/">Accueil</Link>
 
-      <button onClick={() => navigate("./pages/Accueil")}>
+      <NavLink to="/Apropos">A propos</NavLink>
+
+      <Link to="/Contact">Contact</Link>
+
+      <Link to="/Services">Services</Link>
+
+      <button onClick={() => navigate("/")}>
         Accueil
       </button>
-      <button onClick={() => navigate(-1)}>Retour</button>
-      <Link to="./pages/Apropos">A propos</Link>
-      <Link to="/Contact">Contact</Link>
-      <Link to="/Services">Services</Link>
+
+      <button onClick={() => navigate(-1)}>
+        Retour
+      </button>
     </nav>
 
   );

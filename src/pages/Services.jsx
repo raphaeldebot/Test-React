@@ -4,8 +4,6 @@ function Services() {
 
   return (
     <>
-        <Menu />
-
       <h1>Bienvenue sur service</h1>
     </>
   );

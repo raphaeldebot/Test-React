@@ -4,8 +4,6 @@ function Apropos() {
 
   return (
     <>
-        <Menu />
-
       <h1>Bienvenue sur À propos</h1>
     </>
   );

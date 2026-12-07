@@ -8,11 +8,12 @@ import  Services  from './pages/Services';
 
 function MesRoutes(){
     <Routes>
-      <Route path="./pages/Accueil" element={<Accueil />} />
+      <Route path="/" element={<Accueil />} />
       <Route path="/Apropos" element={<Apropos />} />
       <Route path="/Contact" element={<Contact />} />
       <Route path="/Services" element={<Services />} />
       {/* <Route path="*" element={<Page404 />} /> */}
     </Routes>
+    return MesRoutes
 }
 export default MesRoutes;
